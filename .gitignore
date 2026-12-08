@@ -1,0 +1,72 @@
+
+# Python virtual environments
+venv/
+.venv/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+.pytest_cache/
+
+# Frontend dependencies
+node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Private configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Private database
+data/
+*.db
+*.sqlite
+*.sqlite3
+*.db-wal
+*.db-shm
+
+# Datasets and personal camera images
+dataset/
+datasets/
+
+# Large trained models
+models/
+*.keras
+*.h5
+*.joblib
+*.pkl
+*.onnx
+*.npy
+*.npz
+
+# Generated reports
+reports/
+logs/
+*.log
+
+# Temporary files
+temp/
+tmp/
+*.tmp
+
+# IDE settings
+.vscode/
+.idea/
+
+# Operating system files
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Backup files
+*.bak
+*.zip
+
+# Development backup files
+*_backup.py
+*_backup_*.py
