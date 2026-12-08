@@ -70,3 +70,6 @@ desktop.ini
 # Development backup files
 *_backup.py
 *_backup_*.py
+
+# Public demo configuration
+!frontend/.env.demo
